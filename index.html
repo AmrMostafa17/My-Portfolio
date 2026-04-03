@@ -1534,18 +1534,16 @@
     });
 
     // ─── CV DOWNLOAD ───
-    function downloadCV(e) {
-      document.getElementById('downloadBtn').addEventListener('click', function (e) {
-        e.preventDefault();
-
-        const link = document.createElement('a');
-        link.href = 'Amr-Mustafa-CV.pdf'; // ضع الملف في نفس فولدر الموقع
-        link.download = 'Amr-Mustafa-CV.pdf'; // الاسم اللي هيظهر للملف عند التحميل
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-      });
-    }
+    fdocument.getElementById('downloadCV').addEventListener('click', function (e) {
+      e.preventDefault();
+      const fileUrl = 'https://raw.githubusercontent.com/AmrMostafa17/My-Portfolio/main/Amr-Mustafa-CV.pdf';
+      const link = document.createElement('a');
+      link.href = fileUrl;
+      link.download = 'Amr-Mustafa-CV.pdf'; // الاسم اللي هيظهر عند التحميل
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    });
   </script>
 </body>
 
